@@ -12,12 +12,12 @@
     <!-- <arg name="robot_name" value="$(arg robot_name)" unless="$(eval arg('robot_name') == '/')" /> -->
 
     <!--set model initialpose-->
-    <arg name="x_pos" default="0" />
-    <arg name="y_pos" default="0" />
+    <arg name="x_pos" default="-10.4" />
+    <arg name="y_pos" default="-7.48" />
     <arg name="z_pos" default="1" />
     <arg name="R_pos" default="0" />
     <arg name="P_pos" default="0" />
-    <arg name="Y_pos" default="1.54" />
+    <arg name="Y_pos" default="0" />
     
     <!--launch Gazebo Env-->
     <include file="$(find gazebo_ros)/launch/empty_world.launch">
