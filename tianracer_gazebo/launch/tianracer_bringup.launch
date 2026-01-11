@@ -1,5 +1,5 @@
 <launch>
-    <arg name="world" default="tianracer_racetrack" />
+    <arg name="world" default="racetrack" />
     <arg name="robot_name" default="tianracer" />
     <include file="$(find tianracer_gazebo)/launch/tianracer_on_racetrack.launch" >
         <arg name="world" value="$(arg world)" />
